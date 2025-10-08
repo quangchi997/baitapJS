@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Object Hinh Tru</title>
+  </head>
+  <body>
+    <h3>Thông tin hình trụ</h3>
+    <script>
+      let HinhTru = {
+        radius: 10,
+        height: 15,
+      };
+      let theTich = Math.PI * Math.pow(HinhTru.radius, 2) * HinhTru.height;
+      document.write("Thể tích hình trụ:" + theTich.toFixed(2) + "<br>");
+      HinhTru.height = 30;
+      let dienTichToanPhan =
+        2 * Math.PI * HinhTru.radius * (HinhTru.height + HinhTru.radius);
+      document.write(
+        "Chiều cao sau khi cập nhật là :" + HinhTru.height + "<br>"
+      );
+      document.write(
+        "Diện tích toàn phần :" + dienTichToanPhan.toFixed(2) + "<br>"
+      );
+    </script>
+  </body>
+</html>

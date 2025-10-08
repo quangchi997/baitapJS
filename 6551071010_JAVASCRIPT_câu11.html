@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đảo ngược số nguyên</title>
+  </head>
+  <body>
+    <script>
+      function daoNguocSo(n) {
+        var soDao = n.toString().split("").reverse().join("");
+        return parseInt(soDao);
+      }
+      var n = parseInt(prompt("nhập số nguyên:"));
+      var ketQua = daoNguocSo(n);
+      document.write("<h3> số ban đầu:" + n + "</h3>");
+      document.write("<h3> sau khi đảo:" + ketQua + "</h3>");
+    </script>
+  </body>
+</html>

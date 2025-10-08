@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liệt kê các số nguyên tố nhỏ hơn n</title>
+  </head>
+  <body>
+    <script>
+      function laSoNguyenTo(x) {
+        if (x < 2) return false;
+        for (let i = 2; i < Math.sqrt(x); i++) {
+          if (x % i == 0) return false;
+        }
+        return true;
+      }
+      let n = 50;
+      let ketQua = " ";
+      for (let i = 2; i < n; i++) {
+        if (laSoNguyenTo(i)) ketQua += i + " ";
+      }
+      document.write("Các số nguyên tố nhỏ hơn " + n + " là:" + ketQua);
+    </script>
+  </body>
+</html>

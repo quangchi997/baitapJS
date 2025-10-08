@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tính lãi suất đầu tư</title>
+  </head>
+  <body>
+    <h3>Số tiền sau n năm đầu tư</h3>
+    <script>
+      let p = parseFloat(prompt("Nhập số tiền ban đầu:"));
+      let r = parseFloat(prompt("Nhập lãi suất hàng năm:(8%)"));
+      let n = parseFloat(prompt("Nhập số năm gửi"));
+      let A = p * Math.pow(1 + r / 100, n);
+      document.write("nhập số tiền ban đầu" + p + "<br>");
+      document.write("Nhập lãi suất hàng năm:" + r + "%<br>");
+      document.write("Nhập số năm gửi:" + n + "<br>");
+      document.write("Tổng tiền sau " + n + "năm gửi là:" + A.toFixed(2));
+    </script>
+  </body>
+</html>

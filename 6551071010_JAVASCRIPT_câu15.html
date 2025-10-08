@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>object User</title>
+  </head>
+  <body>
+    <h3>Thông tin đối tượng User</h3>
+    <script>
+      let User = {
+        Name: "Max",
+        Age: 20,
+      };
+      document.write("Thông tin ban đầu:");
+      document.write("Tên :" + User.Name + "<br>");
+      document.write("Tuổi :" + User.Age + "<br><br>");
+      User.Surname = "Lee";
+      User.Age = 30;
+      document.write("Sau khi cập nhật:");
+      document.write("Họ:" + User.Surname + "<br>");
+      document.write("Tên :" + User.Name + "<br>");
+      document.write("Tuổi :" + User.Age + "<br>");
+    </script>
+  </body>
+</html>
